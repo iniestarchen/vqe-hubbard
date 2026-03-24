@@ -1,0 +1,35 @@
+{
+  "slug": "vqe-hubbard",
+  "name": "VQE - Hubbard Model Lattice Simulation",
+  "version": "1.0.0",
+  "author": "iniestarchen",
+  "license": "Apache-2.0",
+  "description": "Simulate the Fermi-Hubbard model on a small lattice using VQE. The Hubbard model describes electron interactions in materials \u2014 fundamental to understanding superconductivity, magnetism, and strongly correlated systems. Jordan-Wigner mapping at useful lattice sizes requires Qiskit Nature. A 2-site model (4 qubits) could be hardcoded as educational.",
+  "industries": [
+    "chemistry"
+  ],
+  "techniques": [
+    "vqa"
+  ],
+  "difficulty": "intermediate",
+  "computation_model": "gate",
+  "algorithm_type": "vqa",
+  "qubit_count": 8,
+  "tags": [
+    "vqe",
+    "materials",
+    "hubbard",
+    "condensed-matter",
+    "advanced"
+  ],
+  "access": "open",
+  "source": "official",
+  "metadata": {
+    "complexity_classical": "O(2^(2L)) for L-site lattice",
+    "complexity_quantum": "O(poly(L)) per VQE iteration",
+    "year_introduced": 1963,
+    "references": [
+      "https://doi.org/10.1098/rspa.1963.0204"
+    ]
+  }
+}
